@@ -1,5 +1,5 @@
 ---
-Status: accepted
+Status: superseded by ADR-0005
 ---
 
 # Signal Bench visual world, orange trace

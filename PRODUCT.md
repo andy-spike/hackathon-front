@@ -8,7 +8,7 @@ web
 
 ## Users
 
-A personal investor who runs a portfolio with AI agents. They are an active, hands-on user, not a passive one. They want control and visibility. They read a dense, numbers-first terminal comfortably.
+A personal investor who runs a portfolio with AI agents. They are an active, hands-on user, not a passive one. They want control and visibility. They read numbers comfortably and prefer a calm screen to a full one.
 
 ## Product Purpose
 
@@ -33,7 +33,7 @@ Simulated trading only. No real money. Mock reasoning text, shown with a typewri
 - Risk profiles: Conservative, Balanced, Growth, Aggressive.
 - Models (most recent flagship per lab): OpenAI GPT-5.6 Sol, Anthropic Claude Opus 5, DeepSeek DeepSeek-V4-Pro, Z.ai GLM-5.3, Moonshot Kimi K3, xAI Grok 4.6.
 - Screens: Home, Create Agent, Agent Detail (with a chat box), Portfolio, Market browser, Settings.
-- Home shows portfolio value and allocation, the live feed, and the agent list.
+- Home shows a portfolio value strip, the roster, and one focus pane: the combined feed of every agent, filtered to one agent when the user picks one. Full allocation lives on Portfolio.
 - Live feed: reasoning stream plus action events (buy, sell, rebalance).
 - Time control: play, pause, speed.
 - Single user.
@@ -41,8 +41,8 @@ Simulated trading only. No real money. Mock reasoning text, shown with a typewri
 ## Brand Commitments
 
 - Name: Syndicate.
-- Tone: power-trader terminal. Dense, numbers-first, dark. No hand-holding.
-- Visual world: Signal Bench. A quant's instrument bench. Dark glass, an agent per channel, the feed as a live trace on a grid. One accent: orange. No green.
+- Tone: quiet and confident. Dark, numbers-first, unhurried. No hand-holding, and no more on screen than the moment needs.
+- Visual world: Night Desk. A trading desk after hours. One flat near-black ground, hairline borders, near-monochrome. One accent: orange, for live state and actions only. No green: gains read orange, losses steel.
 - Model names are real lab names, current as of August 2026.
 
 ## Evidence on Hand

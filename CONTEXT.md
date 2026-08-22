@@ -8,6 +8,10 @@ A simulated trading app where the user creates AI investment agents that run a p
 An AI investment agent the user creates. It follows one philosophy in one market and manages a share of the portfolio.
 _Avoid_: bot, advisor, worker
 
+**Roster**:
+The set of agents the user has created, active or paused.
+_Avoid_: channel, lineup, team, list
+
 **Portfolio**:
 The single simulated portfolio all agents work on.
 _Avoid_: account, fund
